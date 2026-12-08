@@ -1,0 +1,3 @@
+child_name,mother_id,dob,sex,date,weight_kg,height_cm,muac_cm,thr_collected
+पिंकी,RCH0000001,,F,2026-12-05,8.2,76,12.1,yes
+नया बच्चा,RCH0000099,2026-01-15,M,2026-12-05,7.9,68,13.8,yes
